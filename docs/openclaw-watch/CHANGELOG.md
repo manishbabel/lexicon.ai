@@ -1,0 +1,1 @@
+- 2026-12-18 — [steering, durable reminders, subagent recovery](2026-12-18-steering-and-durable-reminders.md) (stable 2026.12.15, beta 2026.12.18-beta.1)
