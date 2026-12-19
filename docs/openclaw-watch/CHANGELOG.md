@@ -1,0 +1,1 @@
+- 2026-12-19: [Gemini models, restart-safe cron retries](2026-12-19-gemini-restart-safe-cron.md) — stable 2026.12.16, beta 2026.12.18-beta.2
