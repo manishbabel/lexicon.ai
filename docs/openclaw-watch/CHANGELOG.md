@@ -1,0 +1,1 @@
+- 2026-12-20: [resumable cron + context pinning](2026-12-20-resumable-cron-context.md) — stable 2026.12.16, beta 2026.12.18-beta.2
