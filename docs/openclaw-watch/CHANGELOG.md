@@ -1,0 +1,1 @@
+- 2026-12-22: [cron idempotency + fallback tool-result replay (2026.12.17 / 12.18-beta.3)](2026-12-22-cron-fallback-resume.md)
