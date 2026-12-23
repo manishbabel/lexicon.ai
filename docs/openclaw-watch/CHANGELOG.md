@@ -1,0 +1,1 @@
+- 2026-12-23: [OpenClaw 2026.12.18 / 12.21-beta.1 digest](2026-12-23-agent-templates-cron-review.md) — cron self-review, side questions, restart-safe reminders, agent templates
