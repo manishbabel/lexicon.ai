@@ -1,0 +1,1 @@
+- 2026-12-24 — [restart recovery & automation safety](2026-12-24-restart-recovery.md) (stable 2026.12.19, beta 2026.12.21-beta.3)
