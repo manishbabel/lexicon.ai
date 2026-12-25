@@ -1,0 +1,1 @@
+- 2026-12-25 — stable 2026.12.20 / beta 2026.12.21-beta.3: restart-durable turns, strict agent resolution — [digest](2026-12-25-restart-recovery.md)
