@@ -1,0 +1,1 @@
+- 2026-12-26: [Cron failure repair loop, steering priority](2026-12-26-cron-repair-steering.md) (stable 2026.12.21, beta 2026.12.24-beta.1)
