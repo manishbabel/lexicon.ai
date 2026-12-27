@@ -1,0 +1,1 @@
+- 2026-12-27 — [stable 2026.12.21 / beta 2026.12.24-beta.1: install cards, post-compaction reload fix](2026-12-27-compaction-install-cards.md)
