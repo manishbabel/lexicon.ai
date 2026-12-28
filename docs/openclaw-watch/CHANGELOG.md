@@ -1,0 +1,1 @@
+- 2026-12-28: [compaction anchors, durable subagents, cron catch-up](2026-12-28-compaction-resume-rollback.md) (stable 2026.12.22, beta 2026.12.24-beta.1)
