@@ -1,0 +1,1 @@
+- 2026-12-29: [compaction fallback, cron run integrity, memory taint](2026-12-29-compaction-fallback-and-cron-integrity.md) — stable 2026.12.23, beta 2026.12.24-beta.3
