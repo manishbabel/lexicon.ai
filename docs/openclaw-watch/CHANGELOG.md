@@ -1,0 +1,1 @@
+- 2026-12-30 — [queue durability & access recheck](2026-12-30-queue-durability-and-access-recheck.md): stable 2026.12.23, beta 2026.12.24-beta.3
