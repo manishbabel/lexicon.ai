@@ -1,0 +1,1 @@
+- 2026-12-31 — [Cron outcome honesty, process lifecycle, install verification](2026-12-31-cron-hardening-and-install-verification.md): stable 2026.12.24 / beta 2026.12.24-beta.3.
